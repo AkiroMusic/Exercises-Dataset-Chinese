@@ -165,12 +165,6 @@ exercises-dataset/
 
 由 **Akiro** 翻译并扩展。
 
-**新增语言：**
-- 印地语（hi）
-- 波兰语（pl）
-- 韩语（ko）
-- 法语（fr）
-
 **总计：10 种语言**
 
 ---
@@ -350,12 +344,6 @@ exercises-dataset/
 ### This Translation
 
 Translated and extended by **Akiro**.
-
-**Added Languages:**
-- Hindi (hi)
-- Polish (pl)
-- Korean (ko)
-- French (fr)
 
 **Total: 10 languages**
 
