@@ -1,7 +1,7 @@
 MIT License
 
-Copyright (c) 2026 hasaneyldrm (Original Author)
-Copyright (c) 2026 Akiro (Chinese Translation)
+Copyright (c) 2026 hasaneyldrm
+Copyright (c) 2026 Akiro
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -20,24 +20,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Attribution
-
-This project is a Chinese translation and extension of the original
-[Exercises Dataset](https://github.com/hasaneyldrm/exercises-dataset)
-by [hasaneyldrm](https://github.com/hasaneyldrm).
-
-The original project provides a comprehensive fitness exercise dataset with
-1,324 exercises, animation GIFs, thumbnails, and multilingual instructions.
-
-### Media Attribution
-
-Exercise media (images and GIFs) is © [Gym visual](https://gymvisual.com/)
-and is used with permission at 180×180 resolution. Keep the
-`© Gym visual — https://gymvisual.com/` attribution intact.
-
-Reuse of media is governed by
-[Gym visual's Terms & Conditions](https://gymvisual.com/content/3-terms-and-conditions-of-use).
-Obtain your own license before reusing the media.
